@@ -1,0 +1,6 @@
+{
+  "name": "OSD Mode",
+  "description": "GNOME native OSD for EC hardware performance mode",
+  "uuid": "ecosd@azusa-mikan",
+  "shell-version": ["45","46","47","48","49","50"]
+}
